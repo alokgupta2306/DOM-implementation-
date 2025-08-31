@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    max-width: 600px;
+    width: 90%;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+#greeting {
+    font-size: 2.5rem;
+    color: #333;
+    font-weight: 300;
+    transition: all 0.3s ease;
+}
+
+.boxes-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.box {
+    width: 120px;
+    height: 120px;
+    border: 3px solid #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #555;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    text-transform: capitalize;
+    margin: 0 auto;
+}
+
+.box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.input-section {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+}
+
+#nameInput {
+    padding: 12px 20px;
+    font-size: 1rem;
+    border: 2px solid #ddd;
+    border-radius: 25px;
+    outline: none;
+    width: 250px;
+    text-align: center;
+    transition: border-color 0.3s ease;
+}
+
+#nameInput:focus {
+    border-color: #667eea;
+}
+
+#greetButton {
+    padding: 12px 30px;
+    font-size: 1rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+#greetButton:hover {
+    transform: translateY(-2px);
+}
+
+#greetButton:active {
+    transform: translateY(0);
+}
+
+/* Color classes for boxes */
+.red-bg {
+    background-color: red !important;
+    color: white;
+    border-color: darkred;
+}
+
+.blue-bg {
+    background-color: blue !important;
+    color: white;
+    border-color: darkblue;
+}
+
+.green-bg {
+    background-color: green !important;
+    color: white;
+    border-color: darkgreen;
+}
+
+.yellow-bg {
+    background-color: yellow !important;
+    color: black;
+    border-color: orange;
+}
+
+@media (max-width: 480px) {
+    .boxes-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .box {
+        width: 100px;
+        height: 100px;
+    }
+    
+    #nameInput {
+        width: 200px;
+    }
+}
